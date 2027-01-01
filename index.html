@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Glass Garden | Living art and botanical sculptures</title>
+<meta name="description" content="Handcrafted terrariums: miniature forests, fairy gardens and succulent landscapes in glass. Sales and delivery in Lucknow, Uttar Pradesh only. Order on WhatsApp.">
+<meta property="og:title" content="The Glass Garden">
+<meta property="og:description" content="Living art and botanical sculptures. Handcrafted terrariums, sold and delivered in Lucknow, Uttar Pradesh.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1d4a2b">
+<link rel="icon" type="image/png" href="images/favicon.png?v=20261228b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parch:#f5f0e1;
+  --parch-2:#ebe3cd;
+  --forest:#1d4a2b;
+  --forest-deep:#13321e;
+  --leaf:#4f8a3c;
+  --sage:#dfe9c8;
+  --bark:#6e4b2a;
+  --gold:#b58a3a;
+  --ink:#25301f;
+  --muted:#575f48;
+  --line:#d8cfb2;
+  --wa:#1fa855;
+  --wa-dark:#17813f;
+  --display:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --body:"Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --script:"Caveat", "Segoe Script", cursive;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .15 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);background:var(--parch) var(--grain);color:var(--ink);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto;position:relative}
+
+/* shared icon */
+.ico{flex:none;width:52px;height:52px;border-radius:50%;background:var(--sage);color:var(--forest);display:grid;place-items:center}
+.ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.sprig{position:absolute;color:var(--leaf);pointer-events:none}
+
+/* Header */
+header.top{position:sticky;top:0;z-index:20;background:rgba(245,240,225,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:1.5rem;text-decoration:none;color:var(--forest);letter-spacing:.01em}
+.brand-mark{display:flex;align-items:center}
+.brand-mark img{height:46px;width:auto}
+.brand-mark svg{width:30px;height:30px;fill:none;stroke:var(--forest);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav.links{display:flex;gap:26px;font-size:.95rem;font-weight:600}
+nav.links a{text-decoration:none;color:var(--muted)}
+nav.links a:hover{color:var(--forest)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 .98rem var(--body);padding:12px 22px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:background .2s,color .2s}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-ghost{background:transparent;color:var(--forest);box-shadow:inset 0 0 0 1.5px var(--forest)}
+.btn-ghost:hover{background:var(--forest);color:#fff}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+
+/* Photo slots */
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--forest);font-size:.85rem;font-weight:600;background:linear-gradient(170deg,#e3ecd0,#b9cf9e)}
+.ph svg{width:60px;height:60px;opacity:.7}
+
+/* Hero */
+.hero{overflow:hidden;position:relative;padding-block:64px 80px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.8rem,6vw,4.9rem);line-height:1;letter-spacing:-.01em;color:var(--forest);margin-bottom:22px}
+.hero .lead{font-size:1.15rem;color:var(--muted);max-width:30em;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.signoff{font-family:var(--script);font-size:2rem;color:var(--bark);margin-top:26px;line-height:1.1}
+.frame{position:relative;padding:12px;max-width:430px;width:100%;margin-inline:auto}
+.frame::before{content:"";position:absolute;inset:0;border:1.5px solid var(--gold);border-radius:999px 999px 30px 30px;pointer-events:none}
+.hero-photo{position:relative;aspect-ratio:3/4;border-radius:999px 999px 20px 20px;overflow:hidden;background:var(--sage)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 82%}
+.hero .sprig.a{width:170px;left:-40px;bottom:-30px;opacity:.16;transform:rotate(28deg)}
+.hero .sprig.b{width:130px;right:6%;top:-24px;opacity:.14;transform:rotate(190deg)}
+
+/* Sections */
+section{padding-block:88px}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(2.1rem,4.4vw,3.3rem);line-height:1.05;letter-spacing:-.005em;color:var(--forest);margin-bottom:16px}
+.sub{color:var(--muted);max-width:34em}
+.sub.note{margin-top:8px;color:var(--forest)}
+
+/* About / services */
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.about-photo{position:relative;aspect-ratio:2/3;border-radius:26px 26px 26px 120px;overflow:hidden;background:var(--sage);max-width:420px;width:100%}
+.about-photo img,.explain-photo img{width:100%;height:100%;object-fit:cover}
+.about p.intro{margin-bottom:30px;max-width:34em}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:28px 32px}
+.svc{display:flex;gap:16px;align-items:flex-start}
+.svc h3,.pt h3{font-family:var(--display);font-weight:700;font-size:1.35rem;line-height:1.15;color:var(--forest);margin-bottom:4px}
+.svc p{font-size:.96rem;color:var(--muted)}
+
+/* Products */
+.shop{background:var(--parch-2) var(--grain)}
+.shop-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:38px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:700 .92rem var(--body);padding:9px 18px;border-radius:999px;border:1.5px solid var(--forest);background:transparent;color:var(--forest);cursor:pointer;transition:background .2s,color .2s}
+.chip:hover{background:rgba(29,74,43,.08)}
+.chip[aria-pressed="true"]{background:var(--forest);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:44px 28px}
+.item{display:flex;flex-direction:column}
+.item[hidden]{display:none}
+.photo{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#dcd3b8;isolation:isolate}
+.photo::before{content:"";position:absolute;inset:-12%;background:var(--bg) center/cover;filter:blur(24px) saturate(1.1);opacity:.55;z-index:-1}
+.photo img{width:100%;height:100%;object-fit:contain}
+.photo.zoom{cursor:zoom-in}
+.ribbon{position:absolute;top:16px;left:0;z-index:3;display:inline-flex;align-items:center;gap:6px;padding:7px 20px 7px 12px;font:800 .74rem/1 'Nunito',system-ui,sans-serif;letter-spacing:.03em;color:#2b2110;background:linear-gradient(180deg,#f3d98a,#d9ad45);clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%);box-shadow:0 2px 6px rgba(0,0,0,.25);pointer-events:none}
+.ribbon svg{width:13px;height:13px;flex:none}
+.item h3{font-family:var(--display);font-weight:700;font-size:1.42rem;line-height:1.15;color:var(--forest);margin:18px 0 8px}
+.item p{font-size:.95rem;color:var(--muted);flex:1}
+.item .row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.price{font-weight:700;color:var(--bark);font-size:.95rem}
+.item .btn{padding:10px 18px;font-size:.92rem}
+
+/* Closed terrarium */
+.explain-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.explain-photo{position:relative;aspect-ratio:3/4;border-radius:200px 200px 26px 26px;overflow:hidden;background:var(--sage);max-width:430px;width:100%;margin-inline:auto}
+.pts{display:grid;gap:0;margin-top:30px}
+.pt{display:flex;gap:18px;align-items:flex-start;padding:20px 0;border-top:1px solid var(--line)}
+.pt:last-child{border-bottom:1px solid var(--line)}
+.pt p{font-size:.97rem;color:var(--muted)}
+
+/* Care */
+.care{background:var(--forest) var(--grain);color:#e6edd6;overflow:hidden;position:relative}
+.care h2{color:#f4efd9}
+.care .sub{color:#c3d3b3}
+.care .pts{grid-template-columns:1fr 1fr;column-gap:56px;margin-top:40px}
+.care .pt{border-color:rgba(223,233,200,.22)}
+.care .pt:last-child{border-bottom:0}
+.care .pt:nth-last-child(2){border-bottom:0}
+.care .pt h3{color:#f4efd9}
+.care .pt p{color:#c9d8ba}
+.care .sprig{color:#8cc26b;opacity:.16}
+.care .sprig.a{width:190px;right:-30px;top:-30px;transform:rotate(160deg)}
+.care .sprig.b{width:150px;left:-40px;bottom:-40px;transform:rotate(20deg)}
+
+/* Founder */
+.founder{background:var(--parch-2) var(--grain)}
+.founder .wrap{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center}
+.founder .photo{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;max-width:320px;width:100%;background:var(--sage)}
+.founder .photo img{object-fit:cover}
+.founder p{max-width:32em}
+.founder p+p{margin-top:16px}
+.founder .sig{font-family:var(--script);font-size:2.1rem;color:var(--bark);margin-top:20px;line-height:1.1}
+.founder .sig small{display:block;font:600 .92rem var(--body);color:var(--muted)}
+
+/* How to order */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:40px;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--forest);padding-top:18px}
+.steps li::before{content:counter(s);font-family:var(--display);font-weight:700;font-size:2.6rem;color:var(--gold);line-height:1;display:block;margin-bottom:8px}
+.steps h3{font-family:var(--display);font-weight:700;font-size:1.35rem;color:var(--forest);margin-bottom:6px}
+.steps p{color:var(--muted);font-size:.97rem}
+
+/* Contact */
+.contact{background:var(--forest-deep) var(--grain);color:#e6edd6;overflow:hidden;position:relative}
+.contact h2{color:#f4efd9}
+.contact .sub{color:#b9ccaa;margin-bottom:28px}
+.contact .meta{margin-top:28px;font-size:.95rem;color:#9db38f}
+.contact .wrap{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:center}
+.badge{position:relative;width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#fbf7ea;box-shadow:0 0 0 6px rgba(223,233,200,.14)}
+.badge img{width:100%;height:100%;object-fit:cover;transform:scale(.93)}
+.contact .sprig{color:#8cc26b;opacity:.15;width:180px;right:-20px;bottom:-40px;transform:rotate(-20deg)}
+
+footer{background:var(--forest-deep);color:#8fa683;font-size:.88rem;padding:26px 0;border-top:1px solid rgba(255,255,255,.08)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+/* Floating WhatsApp */
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:background .2s}
+.fab:hover{background:var(--wa-dark)}
+.fab svg{width:30px;height:30px;fill:#fff}
+
+/* Photo viewer */
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(92vw,880px);max-height:94vh;margin:auto;overflow:visible}
+dialog#lb::backdrop{background:rgba(14,28,17,.86)}
+dialog#lb img{max-width:100%;max-height:80vh;margin-inline:auto;border-radius:14px;object-fit:contain}
+dialog#lb p{color:#f4efd9;text-align:center;font-family:var(--display);font-weight:700;font-size:1.4rem;margin-top:12px}
+.lb-x{position:absolute;top:-14px;right:-6px;width:40px;height:40px;border-radius:50%;border:0;background:var(--parch);color:var(--forest);font-size:1.5rem;line-height:1;cursor:pointer}
+
+@media (max-width:900px){
+  nav.links{display:none}
+  .hero{padding-block:40px 56px}
+  .hero-grid,.about-grid,.explain-grid{grid-template-columns:1fr;gap:36px}
+  .about-photo{max-width:300px;margin-inline:auto}
+  .explain-photo{order:-1;max-width:320px}
+  .frame{max-width:340px}
+  .services{grid-template-columns:1fr}
+  .care .pts{grid-template-columns:1fr}
+  .care .pt:nth-last-child(2){border-bottom:1px solid rgba(223,233,200,.22)}
+  .founder .wrap{grid-template-columns:1fr;gap:28px}
+  .founder .photo{max-width:260px}
+  .steps{grid-template-columns:1fr;gap:28px}
+  .contact .wrap{grid-template-columns:1fr;gap:32px}
+  .badge{width:220px}
+  section{padding-block:60px}
+  body{font-size:16px}
+}
+@media (max-width:480px){
+  .top .btn span{display:none}
+  .top .btn{padding:11px 13px}
+  .brand{font-size:1.25rem;gap:8px}
+  .brand-mark img{height:40px}
+  .grid{gap:38px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+.care-guide{margin:26px auto 0;max-width:660px;border-radius:18px;overflow:hidden;border:1px solid var(--line,#d8cdb0);box-shadow:0 10px 30px rgba(60,45,20,.15);background:#fff}
+.care-guide img{display:block;width:100%;height:auto;cursor:zoom-in}
+</style>
+</head>
+<body>
+
+<!-- Icon and leaf library -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.17-.48-.29Z"/></symbol>
+
+  <symbol id="sprig" viewBox="0 0 200 260">
+    <path d="M100 252C96 190 110 130 90 70C84 50 90 25 100 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    <g fill="currentColor">
+      <path d="M0 0C8-14 26-16 40-6C30 9 10 13 0 0Z" transform="translate(98 222) rotate(-30)"/>
+      <path d="M0 0C8-14 26-16 40-6C30 9 10 13 0 0Z" transform="translate(97 196) scale(-1 1) rotate(-28)"/>
+      <path d="M0 0C8-14 26-16 40-6C30 9 10 13 0 0Z" transform="translate(101 166) rotate(-34)"/>
+      <path d="M0 0C8-14 26-16 40-6C30 9 10 13 0 0Z" transform="translate(97 136) scale(-1 1) rotate(-30)"/>
+      <path d="M0 0C8-14 26-16 40-6C30 9 10 13 0 0Z" transform="translate(92 104) rotate(-38)"/>
+      <path d="M0 0C8-14 26-16 40-6C30 9 10 13 0 0Z" transform="translate(89 76) scale(-1 1) rotate(-32)"/>
+      <path d="M0 0C8-14 26-16 40-6C30 9 10 13 0 0Z" transform="translate(93 48) rotate(-44)"/>
+      <path d="M0 0C8-14 26-16 40-6C30 9 10 13 0 0Z" transform="translate(99 22) scale(-1 1) rotate(-50)"/>
+    </g>
+  </symbol>
+
+  <symbol id="i-jar" viewBox="0 0 24 24"><path d="M8 3h8M9 3v2.2M15 3v2.2"/><path d="M7 8.5C7 6.6 8.3 5.2 9 5.2h6c.7 0 2 1.4 2 3.3V18a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3z"/><path d="M12 19v-5"/><path d="M12 14c-2.4 0-3.6-1.4-3.6-3.4 2.4 0 3.6 1.4 3.6 3.4zM12 14c0-2 1.2-3.4 3.6-3.4 0 2-1.2 3.4-3.6 3.4z"/></symbol>
+  <symbol id="i-plant" viewBox="0 0 24 24"><path d="M7 14h10l-1.2 6H8.2z"/><path d="M12 14V8"/><path d="M12 10c-3 0-4.5-1.7-4.5-4 3 0 4.5 1.7 4.5 4zM12 8c0-2.4 1.5-4 4.5-4 0 2.3-1.5 4-4.5 4z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M12 9v11M4 13h16"/><path d="M12 9C10 9 8 8 8 6.5S9.5 4.5 11 5.5C11.8 6 12 9 12 9zm0 0c2 0 4-1 4-2.5S14.5 4.5 13 5.5c-.8.5-1 3.5-1 3.5z"/></symbol>
+  <symbol id="i-custom" viewBox="0 0 24 24"><path d="M4 20l1-4L16.5 4.5a2 2 0 0 1 3 3L8 19z"/><path d="M14.5 6.5l3 3"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.6"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/><path d="M4 4l16 16"/></symbol>
+  <symbol id="i-spray" viewBox="0 0 24 24"><path d="M8 9h6v11a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1z"/><path d="M9 9V6h4v3M13 6h2.5M18 5l1.5-.8M18 7.5h2M18 10l1.5.8"/></symbol>
+  <symbol id="i-fog" viewBox="0 0 24 24"><path d="M7 4h10M8 4v2M16 4v2"/><path d="M7 7h10v10a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3z"/><path d="M10 10.5v1M14 10.5v1M12 13v1"/></symbol>
+  <symbol id="i-temp" viewBox="0 0 24 24"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z"/><path d="M12 8v8"/></symbol>
+  <symbol id="i-tidy" viewBox="0 0 24 24"><path d="M5 20c0-8 4-13 13-14 0 8-4 13-13 14z"/><path d="M5 20L13 12"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11L12 4l8.5 7"/><path d="M6 10v10h12V10"/><path d="M12 17c-2 0-3-1-3-2.8 2 0 3 1 3 2.8zm0 0c0-1.8 1-2.8 3-2.8 0 1.8-1 2.8-3 2.8z"/></symbol>
+  <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 0-13.5-5.8L4 8.5"/><path d="M4 4v4.5h4.5"/><path d="M4 12a8 8 0 0 0 13.5 5.8L20 15.5"/><path d="M20 20v-4.5h-4.5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 4l8 4-8 4-8-4z"/><path d="M4 12l8 4 8-4M4 16l8 4 8-4"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="The Glass Garden, home">
+      <span class="brand-mark">
+        <img src="images/logo.png?v=20261228b" alt="" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none'">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27V16a11 11 0 0 1 22 0v11z"/><path d="M16 25v-7"/><path d="M16 18c-3 0-4.5-1.7-4.5-4 3 0 4.5 1.7 4.5 4zM16 16c0-2.4 1.5-4 4.5-4 0 2.3-1.5 4-4.5 4z"/></svg>
+      </span>
+      The Glass Garden
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#shop">Terrariums</a>
+      <a href="#care">Care guide</a>
+      <a href="#founder">Founder</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-wa wa-link" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>
+      <span>Chat on WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <svg class="sprig a" viewBox="0 0 200 260" aria-hidden="true"><use href="#sprig"/></svg>
+  <svg class="sprig b" viewBox="0 0 200 260" aria-hidden="true"><use href="#sprig"/></svg>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Living art and botanical sculptures</h1>
+      <p class="lead">Handcrafted terrariums: tiny forests, fairy gardens and succulent landscapes grown in glass, delivered to your door in Lucknow.</p>
+      <div class="cta">
+        <a class="btn btn-wa wa-link" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>
+          Order on WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#shop">See all terrariums</a>
+      </div>
+      <p class="signoff">A little green. A lot of life.</p>
+    </div>
+    <div class="frame">
+      <div class="hero-photo slot" data-id="banner" data-alt="Handmade terrariums in glass jars on a wooden shelf in a garden"></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid about">
+    <div class="about-photo slot" data-id="studio-jar" data-alt="A glass terrarium with ferns, moss and a pink-leaved plant under a cork lid"></div>
+    <div>
+      <h2>Small worlds, made by hand</h2>
+      <p class="intro">The Glass Garden is a studio for living art. Every terrarium is built by hand, layer by layer, with real moss, plants, stones and wood, so each one is a little different from the next.</p>
+      <div class="services">
+        <div class="svc"><span class="ico"><svg aria-hidden="true"><use href="#i-jar"/></svg></span><div><h3>Terrariums</h3><p>Forests, fairy gardens and succulent landscapes, sealed in glass.</p></div></div>
+        <div class="svc"><span class="ico"><svg aria-hidden="true"><use href="#i-plant"/></svg></span><div><h3>Plant gifts</h3><p>A living gift that stays green long after the day is over.</p></div></div>
+        <div class="svc"><span class="ico"><svg aria-hidden="true"><use href="#i-gift"/></svg></span><div><h3>Gifts for every occasion</h3><p>Thoughtful gifts for family, friends, colleagues and clients.</p></div></div>
+        <div class="svc"><span class="ico"><svg aria-hidden="true"><use href="#i-custom"/></svg></span><div><h3>Made just for you</h3><p>Share an idea or a theme and we’ll design a terrarium around it.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="wrap">
+    <div class="shop-head">
+      <div>
+        <h2>Our terrariums</h2>
+        <p class="sub">Tap a photo to see it in full. Every piece can be customised: tell us the miniatures, theme and plants you’d like. Tap “Order” and we’ll get a WhatsApp message with its name already filled in.</p>
+        <p class="sub note"><strong>Sale and delivery are available only in Lucknow, Uttar Pradesh.</strong> Contact us for more details.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter terrariums">
+        <button class="chip" data-f="all" aria-pressed="true">All</button>
+        <button class="chip" data-f="lantern" aria-pressed="false">Glass lanterns</button>
+        <button class="chip" data-f="jar" aria-pressed="false">Jars</button>
+        <button class="chip" data-f="bowl" aria-pressed="false">Globe bowls</button>
+        <button class="chip" data-f="succulent" aria-pressed="false">Succulents</button>
+        <button class="chip" data-f="geometric" aria-pressed="false">Geometric shapes</button>
+        <button class="chip" data-f="spiritual" aria-pressed="false">Spiritual</button>
+        <button class="chip" data-f="gifting" aria-pressed="false">Gifting</button>
+        <button class="chip" data-f="budget" aria-pressed="false">Budget friendly</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="explain" id="closed">
+  <div class="wrap explain-grid">
+    <div>
+      <h2>What is a closed terrarium?</h2>
+      <p class="sub">A small garden sealed in glass that mostly looks after itself.</p>
+      <div class="pts">
+        <div class="pt"><span class="ico"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span><div><h3>A garden that recycles</h3><p>The sealed glass reuses its own water and air.</p></div></div>
+        <div class="pt"><span class="ico"><svg aria-hidden="true"><use href="#i-fog"/></svg></span><div><h3>How it works</h3><p>Moisture rises, settles on the glass and trickles back down to water the plants again.</p></div></div>
+        <div class="pt"><span class="ico"><svg aria-hidden="true"><use href="#i-layers"/></svg></span><div><h3>Built in layers</h3><p>Pebbles for drainage, then soil, moss and tropical plants, all working together.</p></div></div>
+        <div class="pt"><span class="ico"><svg aria-hidden="true"><use href="#i-home"/></svg></span><div><h3>Why people love them</h3><p>Very little upkeep, and a piece of nature on your desk or shelf.</p></div></div>
+      </div>
+    </div>
+    <div class="explain-photo slot" data-id="closed-terrarium" data-alt="A closed glass terrarium with moss, ferns and a pink-leaved plant on a wooden slice"></div>
+  </div>
+</section>
+
+<section class="care" id="care">
+  <svg class="sprig a" viewBox="0 0 200 260" aria-hidden="true"><use href="#sprig"/></svg>
+  <svg class="sprig b" viewBox="0 0 200 260" aria-hidden="true"><use href="#sprig"/></svg>
+  <div class="wrap">
+    <h2>Caring for your terrarium</h2>
+    <p class="sub">A few simple habits keep your little garden green and happy. Tap the guide to view it full size.</p>
+    <figure class="care-guide">
+      <img id="careimg" src="images/care-guide.jpg?v=20261228b" alt="Closed terrarium care guide from The Glass Garden: summer and winter care, understanding condensation, general care tips and where to keep your terrarium" width="1024" height="1536" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section class="founder" id="founder">
+  <div class="wrap">
+    <div class="photo slot" data-id="founder" data-alt="Manvendra Singh, founder of The Glass Garden"></div>
+    <div>
+      <h2>Meet the founder</h2>
+      <p>Hi, I’m Manvendra Singh, the founder of The Glass Garden. I love turning moss, stones and tiny plants into little worlds you can keep on your desk or shelf.</p>
+      <p>Message me on WhatsApp for a terrarium you’ve seen here, or tell me what you have in mind and we’ll plan it together.</p>
+      <p class="sig">Manvendra Singh<small>Founder, The Glass Garden</small></p>
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <div class="wrap">
+    <h2>How to order</h2>
+    <p class="sub">No checkout, no sign-up. Just a chat.</p>
+    <ol class="steps">
+      <li><h3>Choose your terrarium</h3><p>Browse the collection and pick the one you love.</p></li>
+      <li><h3>Message us on WhatsApp</h3><p>Tap the order button. Your message is ready to send. Ask us about price, size or availability.</p></li>
+      <li><h3>We deliver it to you</h3><p>Share your delivery address and we’ll arrange delivery to your door. We sell and deliver only in Lucknow, Uttar Pradesh.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <svg class="sprig" viewBox="0 0 200 260" aria-hidden="true"><use href="#sprig"/></svg>
+  <div class="wrap">
+    <div>
+    <h2>Questions or a custom piece?</h2>
+    <p class="sub">Want a different theme, a gift, or a terrarium for an occasion? Message us and we’ll talk it through. Sale and delivery are only in Lucknow, Uttar Pradesh. Contact us for more details.</p>
+    <a class="btn btn-wa wa-link" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>
+      Message us on WhatsApp
+    </a>
+    <p class="meta">WhatsApp: <a href="#" class="wa-link" target="_blank" rel="noopener" id="numtext"></a> &nbsp;·&nbsp; Founder: Manvendra Singh</p>
+    </div>
+    <div class="badge slot" data-id="logo-badge" data-alt="The Glass Garden logo: studio for living art and botanical sculptures"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> The Glass Garden. Living art and botanical sculptures.</span>
+    <span>Orders on WhatsApp. Sale and delivery only in Lucknow, Uttar Pradesh.</span>
+  </div>
+</footer>
+
+<a class="fab wa-link" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>
+</a>
+
+<dialog id="lb" aria-label="Terrarium photo">
+  <button class="lb-x" aria-label="Close photo">×</button>
+  <img alt="">
+  <p></p>
+</dialog>
+
+<script>
+/* ============ EDIT THESE ============ */
+var WHATSAPP = "919140696262";           // country code + number, no + or spaces
+var DISPLAY_NUMBER = "+91 91406 96262";
+/* Photos live in the "images" folder:
+   1.jpg ... 53.jpg (terrariums, in display order), founder.jpg, banner.jpg, studio-jar.jpg, closed-terrarium.jpg,
+   logo.png, favicon.png, logo-badge.jpg
+   .jpeg, .png and .webp also work.
+   Tags decide the filter buttons: lantern, jar, bowl, geometric, succulent, spiritual, gifting.
+   Add a price by filling in "price", e.g. price: "₹1,499". Leave empty to show "Price on WhatsApp". */
+var PRODUCTS = [
+  {id:30, tags:["bowl"], price:"", name:"The Ancient Roots", desc:"A wide glass bowl with a glass lid, gnarled roots and driftwood branches, soft moss, fine ferns and pink fittonia."},
+  {id:9, tags:["bowl"], price:"", name:"The Midnight Garden", desc:"A large glass globe with a light under its lid, packed with rolling moss, a stepping-stone path and a mix of ferns, ivy and fittonia. Especially striking in the evening."},
+  {id:19, tags:["jar"], price:"", name:"The Moonlit Wilds", desc:"A tall oval glass jar with a black lamp-style top that glows softly, holding a rock tower, tall palms, ferns and pink fittonia over layered soil and white sand."},
+  {id:11, tags:["jar"], price:"", name:"The Stone Hollow", desc:"A jute-tied glass jar with a steel lid, holding a sculptural rock, tall grasses, a winding white sand path and a gentle moss-covered slope."},
+  {id:17, tags:["jar"], price:"", name:"The Stone Stair", desc:"A tall glass jar with a cork ball lid, where a stepping-stone staircase climbs through dense moss and pink and green fittonia."},
+  {id:15, tags:["bowl"], price:"", name:"The Lava Arch", desc:"A round glass bowl with a green-rimmed lid and a light inside, planted around a natural black lava-rock arch with a pebble clearing, fresh moss and fittonia."},
+  {id:28, tags:["lantern"], price:"", name:"The Woodland Lantern", desc:"A black-bronze glass lantern with a jute-wrapped top, a mossy rock tower, tall palms, river stones and bright fittonia."},
+  {id:4, tags:["lantern"], price:"", name:"The Hilltop Retreat", desc:"A gold-framed glass lantern with a slate stair path climbing through tall palms, fittonia and moss, above a rich layer of soil."},
+  {id:1, tags:["lantern"], price:"", name:"The Golden Conservatory", desc:"A domed, gold-framed glass conservatory on a natural wood base, planted with feathery palms, red-veined fittonia, curving driftwood and a soft carpet of moss."},
+  {id:31, tags:["geometric"], price:"", name:"The Brass Conservatory", desc:"An eight-sided, brass-framed glass conservatory with arched side panels, filled with tall palms, a twisting driftwood trunk, red and green fittonia and smooth river stones."},
+  {id:2, tags:["jar"], price:"", name:"The Blossom Trail", desc:"A tall glass jar with a warm wooden lid, holding a moss-covered hillside of pink and white fittonia that winds down to a bed of smooth white pebbles."},
+  {id:32, tags:["jar", "budget"], price:"", name:"The Ivy Column", desc:"A tall glass cylinder with a dark walnut lid, holding variegated ivy, a feathery fern, red and white fittonia and a soft carpet of moss over layered soil."},
+  {id:3, tags:["bowl"], price:"", name:"The Mossy Meadow", desc:"A round glass bowl overflowing with plush green moss, a bright blue pebble pond and a weathered rock outcrop, set on a natural wood slice."},
+  {id:33, tags:["geometric", "succulent"], price:"", name:"The Geometric Gem", desc:"A twelve-sided, black-framed glass form on a modern tabletop, planted with bold echeveria rosettes, cushions of moss and smooth cream river stones."},
+  {id:5, tags:["jar"], price:"", name:"The Emerald Tower", desc:"A tall glass cylinder with a warm-light wooden lid, its walls covered in deep moss and climbing ferns above a base of polished river pebbles."},
+  {id:34, tags:["jar", "budget"], price:"", name:"The Red Roof Hill", desc:"A cork-ball jar with a little red-roofed house on a slate-rock hillside, with ivy, ferns, fittonia and a dusting of white sand over rich soil."},
+  {id:6, tags:["bowl"], price:"", name:"The Garden Courtyard", desc:"A round glass globe with a glass lid, edged with smooth white stones and a white picket fence, with tall palms, a rock feature and pink and green fittonia."},
+  {id:35, tags:["bowl"], price:"", name:"The Sunlit Arch", desc:"A round glass globe with a slim LED grow light above it, a moss-covered rock arch, a graceful palm, pink and white fittonia and a gravel path underneath."},
+  {id:7, tags:["lantern", "succulent"], price:"", name:"The Succulent Pavilion", desc:"A gold-framed glass pavilion on a bark-edged wood slice, planted with a large echeveria rosette, baby succulents and colourful glass pebbles on white gravel."},
+  {id:36, tags:["geometric"], price:"", name:"The Little Greenhouse", desc:"A house-shaped black-framed terrarium with a hinged glass roof, a layered rock hillside, palms, creeping ivy, fittonia, moss and pebbles."},
+  {id:8, tags:["jar", "budget"], price:"", name:"The Whispering Glade", desc:"A tall glass jar topped with a natural cork ball lid, holding a cosy moss clearing, slender palms and fine-leaved shrubs over layered soil and sand."},
+  {id:37, tags:["geometric", "succulent", "spiritual"], price:"", name:"The Golden Diamond", desc:"A hanging-style, gold-framed diamond of glass on a bed of white stones, with a jade tree, echeveria, zebra haworthia and a calm spiritual centrepiece."},
+  {id:10, tags:["lantern", "succulent"], price:"", name:"The Desert Jewel", desc:"A gold-framed glass lantern with an echeveria rosette, baby succulents, smooth river stones and bright glass pebbles along a winding white gravel path."},
+  {id:38, tags:["jar", "budget"], price:"", name:"The Sand Strata", desc:"A tall cork-ball jar with layers of white, brown and black sand beneath a moss garden of slender palms and fittonia."},
+  {id:12, tags:["bowl"], price:"", name:"The Pebble Brook", desc:"A wide oval glass bowl with a winding white gravel stream, lava-rock outcrops, delicate shrubs and white-veined fittonia."},
+  {id:39, tags:["geometric"], price:"", name:"The Hexagon Garden", desc:"A black-framed hexagonal glass form with a tall palm, a weathered driftwood branch, red and green fittonia, smooth stones and white pebbles."},
+  {id:13, tags:["lantern"], price:"", name:"The Antique Lantern", desc:"An antique-bronze glass lantern tied with jute rope, planted with a rocky outcrop, ivy, palms, fittonia and a thick blanket of moss."},
+  {id:40, tags:["jar", "budget"], price:"", name:"The Hillside Cottage", desc:"A cork-ball jar with a tiny birdhouse cottage on a mossy rock hillside, with variegated ivy, bamboo palm and soft moss."},
+  {id:14, tags:["jar"], price:"", name:"The Forest Edge", desc:"A square glass jar with a steel lid and a warm glow from above, holding a mossy mountain rock, lush ferns, a tiny pond and a pebble shore."},
+  {id:41, tags:["geometric", "succulent"], price:"", name:"The Desert Prism", desc:"A gold-framed, angled glass prism with echeveria, zebra haworthia, a round cactus, sun-bleached driftwood and smooth river stones over desert sand."},
+  {id:16, tags:["lantern", "succulent", "spiritual"], price:"", name:"The Divine Lantern", desc:"A bronze-finish glass lantern with a wooden top, filled with succulents, white gravel and polished stones around a calm, spiritual centrepiece."},
+  {id:42, tags:["jar", "budget"], price:"", name:"The Mountain Jar", desc:"A wide glass jar with a rimmed lid, a craggy rock peak, trailing ivy, pink fittonia and white stones over rich dark soil."},
+  {id:18, tags:["bowl"], price:"", name:"The Picket Garden", desc:"A round glass bowl with a white picket fence, soft ferns, bright fittonia and a rocky pebble path over layered soil."},
+  {id:43, tags:["geometric"], price:"", name:"The Mossy Cliff", desc:"A tall, black-framed glass display tank with a moss-covered rock face, a sweeping driftwood branch, a stepping-stone path, palms and fittonia above a layered lava-rock base."},
+  {id:20, tags:["jar"], price:"", name:"The Zen Corner", desc:"A square glass jar with a steel lid, a sculptural bonsai-style branch, a mossy rock garden and a stone path over layered soil."},
+  {id:44, tags:["jar", "budget"], price:"", name:"The Rosy Hillside", desc:"A cork-ball jar with ribbons of pink, green and white sand below a mossy rock hill with ivy, a tiny shrub and white pebbles."},
+  {id:21, tags:["bowl"], price:"", name:"The Driftwood Creek", desc:"A round glass bowl with a glass lid, a weathered driftwood log, a mossy stone path, pink fittonia and fresh green ferns."},
+  {id:45, tags:["geometric", "succulent"], price:"", name:"The Tilted Cube", desc:"A black-framed glass cube balanced on its corner, planted with an echeveria, a palm, driftwood, red fittonia, moss and river stones."},
+  {id:22, tags:["jar", "budget"], price:"", name:"The Rainbow Lagoon", desc:"A lamp-style glass bottle with a black shade, layered in coloured sand with a bright blue pond, fittonia and fresh moss."},
+  {id:46, tags:["jar", "budget"], price:"", name:"The Fern Canopy", desc:"A wide glass jar with a feathery fern that grows like a little tree over mossy rocks, red and white fittonia and rich dark soil."},
+  {id:23, tags:["jar", "spiritual", "budget"], price:"", name:"The Meditation Garden", desc:"A wide, open glass cylinder holding a quiet spiritual centrepiece among natural rocks, moss, fittonia and richly layered soil."},
+  {id:47, tags:["geometric", "spiritual"], price:"", name:"The Moss Monolith", desc:"A tall, angular glass terrarium with a slanted top and walls of dense moss, a serene spiritual centrepiece, fittonia, lava stones and layers of soil on a wooden base."},
+  {id:24, tags:["bowl"], price:"", name:"The Rocky Trail", desc:"A wide round glass bowl with natural rock formations, a pebble trail, a small tree, ferns and pink and white fittonia."},
+  {id:48, tags:["jar", "gifting", "budget"], price:"", name:"The Ribbon Jar", desc:"A ready-to-gift cork-lid jar finished with a red velvet bow, holding a feathery fern, red and green fittonia, a rock and a white sand path."},
+  {id:25, tags:["lantern"], price:"", name:"The Golden Hearth", desc:"A gold-framed, house-shaped glass terrarium with a jute-tied top, a branching succulent tree, textured rocks, fittonia and layered soil."},
+  {id:49, tags:["geometric"], price:"", name:"The Pagoda Retreat", desc:"A tall black-framed glass terrarium with a winding stone stair, miniature garden features, ivy climbing a bark trunk, palms and fittonia."},
+  {id:26, tags:["jar"], price:"", name:"The Volcanic Peak", desc:"A burlap-topped glass jar with jute ties, a dramatic black volcanic rock, mossy stones and a sandy pebble clearing."},
+  {id:50, tags:["jar", "budget"], price:"", name:"The Terracotta Fern", desc:"A wide glass jar with a white lid, a bright fern, crisp white-veined fittonia and a terracotta clay pebble path over dark soil."},
+  {id:27, tags:["bowl", "spiritual"], price:"", name:"The Serene Sanctuary", desc:"A lit glass globe with a serene spiritual centrepiece among moss, ferns, pink fittonia and smooth white stones."},
+  {id:51, tags:["jar", "budget"], price:"", name:"The Lava Cone", desc:"A cork-lid cylinder with a black volcanic rock cone, a slender bamboo palm, pink and white fittonia and moss on rich soil."},
+  {id:29, tags:["jar"], price:"", name:"The Garden Picnic", desc:"A wide glass jar with a burlap lid, a moss-and-pebble floor, palms, a natural rock and layers of white sand and soil."},
+  {id:52, tags:["jar", "gifting", "budget"], price:"", name:"The Festive Jar", desc:"A classic glass jar with a domed lid, tied with a festive ribbon and bell, holding lush moss and red and white fittonia. A ready-made gift."},
+  {id:53, tags:["jar", "budget"], price:"", name:"The Forest Spirit", desc:"A cork-lid cylinder with a bamboo palm, variegated pothos, a moss-topped miniature, pink fittonia and smooth stones."}
+];
+/* ============ END EDIT ============ */
+
+function waLink(text){ return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text); }
+var GENERIC = "Hi The Glass Garden! I have a question about your terrariums.";
+
+var PH = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 14h24v6H20z" fill="#1d4a2b"/><path d="M16 22q0-4 4-4h24q4 0 4 4v26q0 8-8 8H24q-8 0-8-8z" fill="none" stroke="#1d4a2b" stroke-width="3"/><path d="M18 46q10-10 28-2v4q0 6-6 6H24q-6 0-6-6z" fill="#1d4a2b" opacity=".5"/></svg><span>Photo coming soon</span>';
+var EXT = ["jpg","jpeg","png","webp","JPG","JPEG","PNG","WEBP"];
+var DIRS = ["images/","Images/",""];
+function candidates(id){
+  var out = [];
+  DIRS.forEach(function(d){ EXT.forEach(function(e){ out.push(d + id + "." + e + "?v=20261228b"); }); });
+  return out;
+}
+
+/* Fills a box with images/<id>.<ext>; shows a placeholder until a photo is found. */
+function fillSlot(box, id, alt, onLoaded){
+  var ph = document.createElement("div");
+  ph.className = "ph"; ph.innerHTML = PH;
+  box.appendChild(ph);
+  var list = candidates(id), i = 0, img = new Image();
+  img.alt = alt;
+  img.decoding = "async";
+  img.onload = function(){ ph.remove(); box.appendChild(img); if(onLoaded) onLoaded(img); };
+  img.onerror = function(){ i++; if(i < list.length){ img.src = list[i]; } };
+  img.src = list[0];
+}
+
+/* Photo viewer */
+var lb = document.getElementById("lb"), lbImg = lb.querySelector("img"), lbCap = lb.querySelector("p");
+lb.addEventListener("click", function(){ lb.close(); });
+function openViewer(src, name){ lbImg.src = src; lbImg.alt = name; lbCap.textContent = name; lb.showModal(); }
+
+/* Static photo slots (banner, founder, section images) */
+document.querySelectorAll(".slot").forEach(function(box){
+  fillSlot(box, box.dataset.id, box.dataset.alt);
+});
+
+/* Products */
+var grid = document.getElementById("grid");
+/* Load each photo shortly before it scrolls into view, so the page opens fast on phones */
+var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ io.unobserve(e.target); e.target._load(); } });
+}, {rootMargin:"600px 0px"}) : null;
+PRODUCTS.forEach(function(p){
+  var el = document.createElement("article");
+  el.className = "item"; el.dataset.tags = " " + p.tags.join(" ") + " ";
+
+  var box = document.createElement("div");
+  box.className = "photo";
+  box._load = function(){ fillSlot(box, p.id, p.name + " terrarium", function(img){
+    box.style.setProperty("--bg", 'url("' + img.src + '")');
+    box.classList.add("zoom");
+    box.tabIndex = 0;
+    box.setAttribute("role", "button");
+    box.setAttribute("aria-label", "View " + p.name + " photo in full");
+    box.addEventListener("click", function(){ openViewer(img.src, p.name); });
+    box.addEventListener("keydown", function(e){ if(e.key === "Enter" || e.key === " "){ e.preventDefault(); openViewer(img.src, p.name); } });
+  }); };
+  if(p.tags.indexOf("budget") > -1){
+    var rb = document.createElement("span"); rb.className = "ribbon";
+    rb.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14M5 9h14M9 4c6 0 6 10 0 10H7l8 6"/></svg>Budget friendly';
+    box.appendChild(rb);
+  }
+  if(io){ io.observe(box); } else { box._load(); }
+  el.appendChild(box);
+
+  var h = document.createElement("h3"); h.textContent = p.name; el.appendChild(h);
+  var d = document.createElement("p"); d.textContent = p.desc; el.appendChild(d);
+  var row = document.createElement("div"); row.className = "row";
+  var pr = document.createElement("span"); pr.className = "price"; pr.textContent = p.price || "Price on WhatsApp"; row.appendChild(pr);
+  var a = document.createElement("a");
+  a.className = "btn btn-wa"; a.target = "_blank"; a.rel = "noopener";
+  a.href = waLink("Hi The Glass Garden! I’d like to order “" + p.name + "”. Could you share the price and availability?");
+  a.setAttribute("aria-label", "Order " + p.name + " on WhatsApp");
+  a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Order';
+  row.appendChild(a); el.appendChild(row);
+  grid.appendChild(el);
+});
+
+document.querySelectorAll(".chip").forEach(function(c){
+  c.addEventListener("click", function(){
+    document.querySelectorAll(".chip").forEach(function(x){ x.setAttribute("aria-pressed", x === c ? "true" : "false"); });
+    var f = c.dataset.f;
+    document.querySelectorAll(".item").forEach(function(it){ it.hidden = !(f === "all" || it.dataset.tags.indexOf(" " + f + " ") > -1); });
+  });
+});
+
+document.querySelectorAll(".wa-link").forEach(function(a){ a.href = waLink(GENERIC); });
+document.getElementById("careimg").addEventListener("click", function(){ openViewer(this.src, "Closed terrarium care guide"); });
+document.getElementById("numtext").textContent = DISPLAY_NUMBER;
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
